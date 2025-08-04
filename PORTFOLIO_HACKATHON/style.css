@@ -1,0 +1,307 @@
+*,
+*::before
+*::after{
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    background: #000035;
+    color: #fbfcfd;
+    background-image: url(images/BG_VERSION_TWO.jpg);
+    background-position: center;  
+    background-repeat: no-repeat; 
+    background-attachment: fixed;  
+}
+
+#header{
+    width: 100%;
+    height: 100vh;
+}
+
+.container{
+    padding: 5px 5%;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 10px 20px;
+
+}
+
+nav ul li a{
+    color: #fbfcfd;
+    text-decoration: none;
+    font-size: 18px;
+    position: relative;
+}
+
+nav ul li a::after{
+    content: '';
+    width: 0;
+    height: 3px;
+    background: #008080;
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    transition: 0.5s;
+}
+
+nav ul li a:hover::after{
+    width: 100%;
+}
+
+.logo{
+    width: 200px;
+    height: 100px;
+}
+
+.header-text{
+    margin-top: 15%;
+    font-size: 30px;
+}
+
+.header-text h1{
+    font-size: 90px;
+    margin-top: 20px;
+}
+
+/*--------about------------*/
+#about{
+    padding: 80px 0;
+}
+
+.row{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.about-col-1{
+   flex-basis: 35%; 
+}
+
+.about-col-1 img{
+ width: 100%;
+ border-radius: 15px;
+}
+
+.about-col-2{
+    flex-basis: 60%;
+}
+
+.sub-title{
+    font-size: 60px;
+    font-weight: 600;
+    color: #008080;
+}
+
+.tab-titles{
+    display: flex;
+    margin: 20px 0;
+}
+
+.tab-links{
+    margin: 50px;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    position: relative;
+}
+
+.tab-links::after{
+    content: '';
+    width: 0;
+    height: 3px;
+    background: #008080;
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    transition: 0.5s;
+}
+
+.tab-links.active-link::after{
+    width: 50%;
+}
+
+.tab-content-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px; 
+  max-width: 1200px;
+}
+
+.tab-content {
+  flex: 1;
+  max-width: 280px; 
+  padding: 20px;
+  background-color: #0b0b3b;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.tab-content ul li{
+list-style: none;
+margin: 0;
+}
+
+.tab-content ul li span{
+    color:#008080;
+    font-size: 14px;
+} 
+
+@media (max-width: 900px) {
+  .tab-contents-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .tab-content {
+    width: 90%;
+  }
+}
+
+/*------------project----------*/
+#project{
+    padding: 80px 0;
+}
+
+.about-col-2-projects{
+    flex-basis: 60%;
+}
+
+.project-box{
+  background-color: #0b0b3b;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.project-box p{
+  margin-bottom: 1.2rem;
+  line-height: 1.6;
+}
+
+.project-box ol {
+  padding-left: 1.5rem;
+  margin-top: 1rem;
+}
+
+.project-box ol li {
+  margin-bottom: 0.8rem;
+  line-height: 1.5;
+}
+
+
+/*----------interests--------*/
+#interests{
+   padding: 30px 0; 
+}
+
+.interests-list{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-gap: 40px;
+    margin-top: 50px;
+}
+
+.interests-list > div {
+  background-color: #0b0b3b;
+  border-radius: 8px;
+  padding: 20px;
+  color: #ffffff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.interests-list > div:hover {
+  transform: translateY(-5px);
+}
+
+.interests-list h2 {
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+}
+
+.interests-list p {
+  line-height: 1.6;
+  margin-bottom: 1.2rem;
+}
+
+
+/*-----contact----------*/
+#contact{
+  padding: 60px 20px;
+  font-size: 1.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+#contact .contact-wrapper {
+  width: 90%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+#contact h2 {
+  color: #008080;
+}
+
+#contact form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+#contact input,
+#contact textarea {
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+#contact button {
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #008080;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+#contact button:hover {
+  background-color: #006666;
+}
+/*-------footer-----*/
+footer {
+  text-align: center;
+  padding: 0;
+  background: #008080;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+}
+
